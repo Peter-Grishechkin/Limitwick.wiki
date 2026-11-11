@@ -15,25 +15,25 @@ The [README](https://github.com/Peter-Grishechkin/Limitwick#readme) is the short
 
 | Page | What it covers |
 | --- | --- |
-| [Installation](Installation) | Requirements, first launch, choosing Codex or Claude, updating, moving from 1.x |
-| [Menu bar and panel](Menu-Bar-and-Panel) | The bars, the panel card, reset times, the context menu |
-| [Sessions window](Sessions-Window) | Pixel mascots for your sessions of the last 24 hours |
-| [Activity indicator and hooks](Activity-Indicator-and-Hooks) | The animation next to the bars, installing and trusting hooks |
-| [Themes, PiP and widgets](Themes-PiP-and-Widgets) | Four themes, the Picture-in-Picture window, 16 desktop widgets |
-| [Settings](Settings) | Every setting, its default, and the matching preference key |
-| [Refresh, notifications and updates](Refresh-Notifications-and-Updates) | How often data refreshes, when alerts come, how updates install |
-| [Privacy and data](Privacy-and-Data) | What the app reads, what it sends, which files it writes |
-| [Uninstall](Uninstall) | Removing the app, its hooks and its files |
-| [Troubleshooting and FAQ](Troubleshooting-and-FAQ) | Common problems and short answers |
+| [Installation](https://github.com/Peter-Grishechkin/Limitwick/wiki/Installation) | Requirements, first launch, choosing Codex or Claude, updating, moving from 1.x |
+| [Menu bar and panel](https://github.com/Peter-Grishechkin/Limitwick/wiki/Menu-Bar-and-Panel) | The bars, the panel card, reset times, the context menu |
+| [Sessions window](https://github.com/Peter-Grishechkin/Limitwick/wiki/Sessions-Window) | Pixel mascots for your sessions of the last 24 hours |
+| [Activity indicator and hooks](https://github.com/Peter-Grishechkin/Limitwick/wiki/Activity-Indicator-and-Hooks) | The animation next to the bars, installing and trusting hooks |
+| [Themes, PiP and widgets](https://github.com/Peter-Grishechkin/Limitwick/wiki/Themes-PiP-and-Widgets) | Four themes, the Picture-in-Picture window, 16 desktop widgets |
+| [Settings](https://github.com/Peter-Grishechkin/Limitwick/wiki/Settings) | Every setting, its default, and the matching preference key |
+| [Refresh, notifications and updates](https://github.com/Peter-Grishechkin/Limitwick/wiki/Refresh-Notifications-and-Updates) | How often data refreshes, when alerts come, how updates install |
+| [Privacy and data](https://github.com/Peter-Grishechkin/Limitwick/wiki/Privacy-and-Data) | What the app reads, what it sends, which files it writes |
+| [Uninstall](https://github.com/Peter-Grishechkin/Limitwick/wiki/Uninstall) | Removing the app, its hooks and its files |
+| [Troubleshooting and FAQ](https://github.com/Peter-Grishechkin/Limitwick/wiki/Troubleshooting-and-FAQ) | Common problems and short answers |
 
 ## For developers
 
 | Page | What it covers |
 | --- | --- |
-| [Building and contributing](Building-and-Contributing) | Build, test, development vs. release builds, pull requests |
-| [Architecture](Architecture) | Source map, data flow, dependencies |
-| [Releasing](Releasing) | Version numbers, release archive, Sparkle appcast |
-| [Release history](Release-History) | What each minor version added |
+| [Building and contributing](https://github.com/Peter-Grishechkin/Limitwick/wiki/Building-and-Contributing) | Build, test, development vs. release builds, pull requests |
+| [Architecture](https://github.com/Peter-Grishechkin/Limitwick/wiki/Architecture) | Source map, data flow, dependencies |
+| [Releasing](https://github.com/Peter-Grishechkin/Limitwick/wiki/Releasing) | Version numbers, release archive, Sparkle appcast |
+| [Release history](https://github.com/Peter-Grishechkin/Limitwick/wiki/Release-History) | What each minor version added |
 
 ## At a glance
 

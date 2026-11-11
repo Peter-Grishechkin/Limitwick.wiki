@@ -1,22 +1,22 @@
-**[Limitwick](Home)**
+**[Limitwick](https://github.com/Peter-Grishechkin/Limitwick/wiki/Home)**
 
 **Using Limitwick**
-- [Installation](Installation)
-- [Menu bar and panel](Menu-Bar-and-Panel)
-- [Sessions window](Sessions-Window)
-- [Activity indicator and hooks](Activity-Indicator-and-Hooks)
-- [Themes, PiP and widgets](Themes-PiP-and-Widgets)
-- [Settings](Settings)
-- [Refresh, notifications and updates](Refresh-Notifications-and-Updates)
-- [Privacy and data](Privacy-and-Data)
-- [Uninstall](Uninstall)
-- [Troubleshooting and FAQ](Troubleshooting-and-FAQ)
+- [Installation](https://github.com/Peter-Grishechkin/Limitwick/wiki/Installation)
+- [Menu bar and panel](https://github.com/Peter-Grishechkin/Limitwick/wiki/Menu-Bar-and-Panel)
+- [Sessions window](https://github.com/Peter-Grishechkin/Limitwick/wiki/Sessions-Window)
+- [Activity indicator and hooks](https://github.com/Peter-Grishechkin/Limitwick/wiki/Activity-Indicator-and-Hooks)
+- [Themes, PiP and widgets](https://github.com/Peter-Grishechkin/Limitwick/wiki/Themes-PiP-and-Widgets)
+- [Settings](https://github.com/Peter-Grishechkin/Limitwick/wiki/Settings)
+- [Refresh, notifications and updates](https://github.com/Peter-Grishechkin/Limitwick/wiki/Refresh-Notifications-and-Updates)
+- [Privacy and data](https://github.com/Peter-Grishechkin/Limitwick/wiki/Privacy-and-Data)
+- [Uninstall](https://github.com/Peter-Grishechkin/Limitwick/wiki/Uninstall)
+- [Troubleshooting and FAQ](https://github.com/Peter-Grishechkin/Limitwick/wiki/Troubleshooting-and-FAQ)
 
 **Development**
-- [Building and contributing](Building-and-Contributing)
-- [Architecture](Architecture)
-- [Releasing](Releasing)
-- [Release history](Release-History)
+- [Building and contributing](https://github.com/Peter-Grishechkin/Limitwick/wiki/Building-and-Contributing)
+- [Architecture](https://github.com/Peter-Grishechkin/Limitwick/wiki/Architecture)
+- [Releasing](https://github.com/Peter-Grishechkin/Limitwick/wiki/Releasing)
+- [Release history](https://github.com/Peter-Grishechkin/Limitwick/wiki/Release-History)
 
 **Links**
 - [Download](https://github.com/Peter-Grishechkin/Limitwick/releases/latest)
