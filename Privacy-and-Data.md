@@ -8,7 +8,7 @@
 ```mermaid
 flowchart LR
     openai(["OpenAI"]) <-. "your sign-in" .-> codex["Codex CLI<br>codex app-server"]
-    anthropic(["Anthropic"]) <-. "your sign-in" .-> claude["Claude Code<br>/usage, hidden terminal"]
+    anthropic(["Anthropic"]) <-. "your sign-in" .-> claude["Claude Code<br>/usage as JSON"]
     codex -- "limits" --> app{{"Limitwick"}}
     claude -- "limits" --> app
     hooks["Activity hooks"] -- "events, no prompts" --> app
@@ -23,7 +23,7 @@ flowchart LR
 | Source | What is read |
 | --- | --- |
 | `codex app-server` | Rate limits: percentages, window lengths, reset times. |
-| Claude Code `/usage` | The usage screen: percentages and reset times. |
+| Claude Code `/usage` | Plan limits from its JSON output, or from the usage screen as a fallback: percentages and reset times. |
 | Hook events | Event type, session, turn and tool-call IDs, time, project folder name, launching app's bundle ID, kind of tool. Details: [Activity indicator and hooks](Activity-Indicator-and-Hooks#what-the-hooks-send). |
 | Claude app session files | Session ID, CLI session ID, folder, title, last activity, archived flag. |
 | Claude Code transcripts (`~/.claude/projects`) | Folder and entry point, from the first 64 KB of files changed in the last 24 hours. |

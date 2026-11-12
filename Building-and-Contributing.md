@@ -40,7 +40,7 @@ There is no XCTest target. Each test file in `Tests/` is compiled with `swiftc` 
 
 | Test | Covers |
 | --- | --- |
-| `ClaudeTests.swift` | Parsing the Claude Code `/usage` screen, against the fake CLI in `Tests/fake-claude` |
+| `ClaudeTests.swift` | Parsing the Claude Code `/usage` JSON and screen, against the fake CLI in `Tests/fake-claude` |
 | `QuotaTests.swift` | Codex app-server protocol, CLI lookup and reset texts, against `Tests/fake-codex` |
 | `RefreshCoordinatorTests.swift` | Refresh scheduling and back-off |
 | `NoticeServiceTests.swift` | Low-quota and reset alerts |
