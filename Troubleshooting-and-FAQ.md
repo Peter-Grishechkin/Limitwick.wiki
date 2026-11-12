@@ -22,6 +22,7 @@ The error appears under the card in the panel and the Picture-in-Picture window.
 | Claude Code is not signed in. Run claude in Terminal and sign in. | Use **Settings → Sign in to Claude…**, or run `claude` and type `/login`. |
 | Claude Code did not return usage in time. | Check sign-in and network, then **Refresh**. |
 | Claude could not load usage. | Claude's service did not answer. Try again later. |
+| Claude Code could not refresh usage. Try again later. | Claude Code's usage page is rate limited or did not answer, so Claude Code showed usage it loaded earlier. Limitwick keeps the previous values dimmed (or shows Claude Code's earlier values with their age if it has none yet) and retries with longer pauses. |
 | Could not read Claude usage. Check /usage in Claude Code and refresh. | Run `/usage` in Claude Code yourself. If it works there, a Claude Code update may have changed the screen Limitwick reads; check for a Limitwick update or [open an issue](https://github.com/Peter-Grishechkin/Limitwick/issues). |
 | Could not start Claude Code. | Check the installation and that macOS does not block it. |
 

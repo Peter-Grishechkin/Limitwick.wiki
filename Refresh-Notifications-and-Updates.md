@@ -13,7 +13,7 @@
 - **Codex.** Limitwick starts the Codex CLI's local `codex app-server` and calls `account/rateLimits/read`. The CLI talks to OpenAI with your own sign-in. A request times out after 20 seconds.
 - **Claude.** Limitwick starts Claude Code in a hidden terminal, runs `/usage` and reads the numbers from the screen. Claude Code starts with hooks, MCP servers and remote control turned off and no tools allowed, in its own empty folder. A request times out after 30 seconds.
 
-Claude Code has no documented API for usage, so a Claude Code update that changes the `/usage` screen can break reading until Limitwick is updated. Reset times it cannot read are shown as **Reset unavailable**.
+Claude Code has no documented API for usage, so a Claude Code update that changes the `/usage` screen can break reading until Limitwick is updated. Reset times it cannot read are shown as **Reset unavailable**. When Claude Code cannot refresh usage and shows values it loaded earlier ("Showing last-known usage"), Limitwick shows them as previous data, not as a fresh update.
 
 ## Notifications
 
