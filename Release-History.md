@@ -4,6 +4,7 @@ The main step of each minor version. Full notes for every release, including pat
 
 | Version | Date | Main change |
 | --- | --- | --- |
+| [2.8.0](https://github.com/Peter-Grishechkin/Limitwick/releases/tag/v2.8.0) | 2026-11-12 | Claude limits read from Claude Code's JSON output in about two seconds, with the usage screen as fallback; last-known Claude usage shown as previous data. |
 | [2.7.0](https://github.com/Peter-Grishechkin/Limitwick/releases/tag/v2.7.0) | 2026-11-11 | Sessions mascots wear hats, sunglasses and monocles chosen by session ID; mascots no longer touch the tile edge. |
 | [2.6.0](https://github.com/Peter-Grishechkin/Limitwick/releases/tag/v2.6.0) | 2026-11-11 | Sessions tiles show the kind of running tool; failed tool calls shake, failed turns get crossed-out eyes and a red light. |
 | [2.5.0](https://github.com/Peter-Grishechkin/Limitwick/releases/tag/v2.5.0) | 2026-11-11 | Claude app session titles on tiles, the `>_` face for Codex, animated tiles and the green "new result" light. |
