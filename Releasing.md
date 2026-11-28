@@ -22,11 +22,13 @@ Fetch tags first (`git fetch --tags origin`) so the next number is based on the 
    ```
 
    Never publish `Limitwick-Development.app`.
-3. **Create the archive**, keeping the framework symlinks:
+3. **Create the archive**, keeping the framework symlinks and leaving out extended attributes. macOS adds attributes such as `com.apple.provenance` to the built files; with `--sequesterRsrc` they would end up in the ZIP as `__MACOSX/._*` entries.
 
    ```sh
-   ditto -c -k --sequesterRsrc --keepParent build/Limitwick.app Limitwick-<version>-macOS-Apple-Silicon.zip
+   ditto -c -k --norsrc --noextattr --keepParent build/Limitwick.app Limitwick-<version>-macOS-Apple-Silicon.zip
    ```
+
+   Check that `zipinfo -1 Limitwick-<version>-macOS-Apple-Silicon.zip | grep -c '\._'` prints 0 and that `codesign --verify --deep --strict` passes on the app unpacked from the ZIP.
 
 4. **Publish the GitHub release** with that ZIP. The notes must have a non-empty `## Changes` section in Markdown: Sparkle shows it in the update window.
 
