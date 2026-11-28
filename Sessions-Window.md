@@ -6,6 +6,7 @@ Choose **Show Sessions** in the menu bar icon's context menu. The window shows y
 
 - **Name.** Sessions of the Claude desktop app show their title from the app, on up to two lines; the project folder is in the tooltip. Other sessions show the name of the project folder (not its full path).
 - **State.** The mascot's pose and the caption under it.
+- **Context (Claude only).** The tile frame shows how full the session's context window is: 20 segments light up clockwise from the top-left corner, so each side is a quarter of the window and each corner marks 25 %. Orange while the session works or waits for you, grey once it is done. The tooltip gives the count, such as `context 211k of 1M (21%)`. Current Claude models have a 1M window, so a typical session lights the top side or less. Codex tiles keep a plain frame: Codex stores its session files compressed.
 - **Outfit.** Every mascot wears a hat in its session colour: a cap, a top hat, a beanie, a crown or headphones. About two in three also wear sunglasses or a monocle. The outfit comes from the session ID, stays the same after a restart and helps tell apart sessions in the same folder.
 
 <img src="https://raw.githubusercontent.com/Peter-Grishechkin/Limitwick/main/docs/images/session-outfits.png" alt="Ten mascots in a cap, a top hat, a beanie, a crown and headphones, some with sunglasses or a monocle" width="872">
@@ -50,7 +51,7 @@ Codex hooks do not report permission prompts, so only Claude tiles can show **Wa
 | --- | --- |
 | [Activity hooks](Activity-Indicator-and-Hooks) | Live states: working, tool, waiting, finished, failed. Without hooks, tiles show only past sessions. |
 | Claude app session files | Earlier Claude app sessions: ID, folder, title, last activity, archived flag; when you last switched to a session in the app, to turn off its light. |
-| Claude Code transcripts in `~/.claude/projects` | Earlier terminal sessions of Claude Code: folder and entry point (only the first 64 KB of each file). |
+| Claude Code transcripts in `~/.claude/projects` | Earlier terminal sessions of Claude Code: folder and entry point (only the first 64 KB of each file). For every Claude session, the context gauge: token counts and model name of the last reply (only the last 64 KB, or 512 KB after a long tool result). |
 | Codex session files in `~/.codex/sessions` | Earlier Codex sessions: the first line (`session_meta`) only. Subagent threads are skipped. |
 
 History is read when the window opens and every five minutes. Files not changed in the last 24 hours are not opened. Prompts and replies are never read. These are internal formats of other apps and can change with their updates.
