@@ -17,7 +17,7 @@ Limitwick adds only its own entries and keeps your other hooks and settings:
 | Service | Config file | Events used |
 | --- | --- | --- |
 | Codex | `$CODEX_HOME/hooks.json` (default `~/.codex/hooks.json`) | `UserPromptSubmit`, `PreToolUse`, `PostToolUse`, `Stop`, `Interrupt` |
-| Claude Code | `~/.claude/settings.json` (or `$CLAUDE_CONFIG_DIR/settings.json`) | `UserPromptSubmit`, `PreToolUse`, `PostToolUse`, `PostToolUseFailure`, `Stop`, `StopFailure`, `SessionEnd`, `Notification` |
+| Claude Code | `~/.claude/settings.json` (or `$CLAUDE_CONFIG_DIR/settings.json`) | `UserPromptSubmit`, `PreToolUse`, `PostToolUse`, `PostToolUseFailure`, `Stop`, `StopFailure`, `SessionEnd`, `Notification`, `SubagentStart`, `SubagentStop` |
 
 Both setup scripts refuse to touch a config file in an unexpected format instead of overwriting it.
 
@@ -56,7 +56,8 @@ Hooks send events only to Limitwick instances running on the same Mac. Each even
 
 - the event type, session and turn IDs, the tool-call ID and the time;
 - for the Sessions window: the **name** of the project folder (the last path component, not the full path), the bundle ID of the app that started the session and, for Claude Code, its entry point, process ID and host session ID;
-- on `PreToolUse`: the **kind** of tool from a fixed list: `edit`, `shell`, `read`, `search`, `web`, `agent`, `plan`, `mcp` or `other`.
+- on `PreToolUse`: the **kind** of tool from a fixed list: `edit`, `shell`, `read`, `search`, `web`, `agent`, `plan`, `mcp` or `other`;
+- for Claude Code: the **ID** of the subagent an event comes from and, on `Stop`, the IDs of subagents still running in the background; never their type, task or reply.
 
 Hooks never send prompts, responses, command text, tool names, MCP server names, tool input or tool output. The mapping from tool names to kinds happens inside the hook script.
 
