@@ -4,6 +4,7 @@ The main step of each minor version. Full notes for every release, including pat
 
 | Version | Date | Main change |
 | --- | --- | --- |
+| [2.10.0](https://github.com/Peter-Grishechkin/Limitwick/releases/tag/v2.10.0) | 2026-11-30 | Claude tiles in the Sessions window count the subagents at work; a `claude` started inside a Claude app session no longer gets its own tile. |
 | [2.9.0](https://github.com/Peter-Grishechkin/Limitwick/releases/tag/v2.9.0) | 2026-11-28 | The frame of a Claude tile in the Sessions window shows how full the session's context window is. |
 | [2.8.0](https://github.com/Peter-Grishechkin/Limitwick/releases/tag/v2.8.0) | 2026-11-12 | Claude limits read from Claude Code's JSON output in about two seconds, with the usage screen as fallback; last-known Claude usage shown as previous data. |
 | [2.7.0](https://github.com/Peter-Grishechkin/Limitwick/releases/tag/v2.7.0) | 2026-11-11 | Sessions mascots wear hats, sunglasses and monocles chosen by session ID; mascots no longer touch the tile edge. |
