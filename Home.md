@@ -18,6 +18,7 @@ The [README](https://github.com/Peter-Grishechkin/Limitwick#readme) is the short
 | [Installation](https://github.com/Peter-Grishechkin/Limitwick/wiki/Installation) | Requirements, first launch, choosing Codex or Claude, updating, moving from 1.x |
 | [Menu bar and panel](https://github.com/Peter-Grishechkin/Limitwick/wiki/Menu-Bar-and-Panel) | The bars, the panel card, reset times, the context menu |
 | [Sessions window](https://github.com/Peter-Grishechkin/Limitwick/wiki/Sessions-Window) | Pixel mascots for your sessions of the last 24 hours |
+| [Office window](https://github.com/Peter-Grishechkin/Limitwick/wiki/Office-Window) | The same sessions as employees walking around a pixel office |
 | [Activity indicator and hooks](https://github.com/Peter-Grishechkin/Limitwick/wiki/Activity-Indicator-and-Hooks) | The animation next to the bars, installing and trusting hooks |
 | [Themes, PiP and widgets](https://github.com/Peter-Grishechkin/Limitwick/wiki/Themes-PiP-and-Widgets) | Four themes, the Picture-in-Picture window, 16 desktop widgets |
 | [Settings](https://github.com/Peter-Grishechkin/Limitwick/wiki/Settings) | Every setting, its default, and the matching preference key |

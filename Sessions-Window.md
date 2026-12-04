@@ -41,7 +41,7 @@ Codex hooks do not report permission prompts, so only Claude tiles can show **Wa
 - **Click a tile** to open the session. A Claude app session opens in the Claude app. A session running in a terminal brings that terminal app to the front; Limitwick cannot pick the tab. Codex sessions read from disk have no app to open yet.
 - **Green and red lights** turn off when you open the session, send a new prompt in it, or choose **Mark All as Seen** (right-click the window). Switching to a Claude app session in the Claude app after the turn ends also counts: the light goes off within 15 seconds. If you were already in that session when the turn ended, the light still comes on. For terminal sessions Limitwick cannot tell whether you already read the answer.
 - **Drag** the window by the space between tiles. It has no title bar.
-- **Settings → Sessions window** sets the position and the number of tiles:
+- **Settings → Sessions and Office windows** sets the position and the number of tiles, for the [Office window](Office-Window) too:
   - **Above all windows** (default) or **On the desktop** — one level above desktop icons, under other windows, and it stays in place during Mission Control;
   - **Sessions shown:** 4, 8 or 16 (default 16).
 - **Reduce motion** (System Settings → Accessibility → Display) keeps every tile in one still pose. Tiles also stop animating while other windows cover the whole Sessions window.

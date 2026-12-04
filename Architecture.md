@@ -55,6 +55,9 @@ flowchart LR
 | `Sources/Activity.swift` | Activity monitors and the Lottie menu bar animation |
 | `Sources/Sessions.swift` | Session model, store, history reader, outfits, `SessionLook` |
 | `Sources/SessionGrid.swift` | Sessions window: grid, tiles, pixel mascots, animation clock |
+| `Sources/Office.swift` | Office window model: floor plan, walkways, places by state, desks, meetings, reports, walks |
+| `Sources/OfficeView.swift` | Office drawing: room, furniture, employees, helpers, signs; one frame as a list of images |
+| `Sources/OfficeWindowView.swift` | Office window: the frame as Core Animation layers, clicks, hover tag, menu, VoiceOver |
 | `Widget/LimitwickWidget.swift` | Widget bundle: 16 variants (theme × appearance × service) |
 | `Widget/SharedSnapshot.swift` | Snapshot model and file locations, shared by app and widget |
 | `Resources/useAnimations/` | Hook and setup scripts, Lottie animations |

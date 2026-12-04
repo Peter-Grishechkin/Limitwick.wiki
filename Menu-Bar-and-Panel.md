@@ -57,6 +57,7 @@ The card dims, the footer changes to `Codex · Previous data · Updated 12 min a
 | **Refresh** | ⌘R | Requests fresh limits now. |
 | **Show Picture-in-Picture** / **Hide Picture-in-Picture** | | Opens or closes the [floating window](Themes-PiP-and-Widgets#picture-in-picture). |
 | **Show Sessions** / **Hide Sessions** | | Opens or closes the [Sessions window](Sessions-Window). |
+| **Show Office** / **Hide Office** | | Opens or closes the [Office window](Office-Window). |
 | **Settings…** | ⌘, | Opens [Settings](Settings). |
 | **About Limitwick** | | Version, links to GitHub and to the author's Telegram channel (in Russian). |
 | **Check for Updates…** | | Checks for a new version now. When one is found, the menu names it. |

@@ -10,8 +10,8 @@ Open **Settings…** from the menu bar icon's context menu or press ⌘, while t
 | **Appearance** | **Theme** | Industrial | Industrial, Dot Matrix, Paper, Terminal. Per service. |
 | | **Mode** | Auto | Auto, Light, Dark. Per service. |
 | | **Show … activity in menu bar** | On, once hooks are installed | Installs the [hooks](Activity-Indicator-and-Hooks) if missing. Per service. |
-| **Sessions window** | **Position** | Above all windows | Or **On the desktop**. |
-| | **Sessions shown** | 16 | 4, 8 or 16 tiles. |
+| **Sessions and Office windows** | **Position** | Above all windows | Or **On the desktop**. Applies to both windows. |
+| | **Sessions shown** | 16 | 4, 8 or 16 tiles; the [Office](Office-Window) shows as many employees. |
 | **Low quota** | **Warn below** | 20% | 1–99%. Below it bars and cards turn red, even with notifications off. Per service. |
 | **Notifications** | **Low remaining quota** | Off | Per service. |
 | | **Confirmed quota reset** | Off | Per service. |

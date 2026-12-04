@@ -4,6 +4,7 @@
 - [Installation](https://github.com/Peter-Grishechkin/Limitwick/wiki/Installation)
 - [Menu bar and panel](https://github.com/Peter-Grishechkin/Limitwick/wiki/Menu-Bar-and-Panel)
 - [Sessions window](https://github.com/Peter-Grishechkin/Limitwick/wiki/Sessions-Window)
+- [Office window](https://github.com/Peter-Grishechkin/Limitwick/wiki/Office-Window)
 - [Activity indicator and hooks](https://github.com/Peter-Grishechkin/Limitwick/wiki/Activity-Indicator-and-Hooks)
 - [Themes, PiP and widgets](https://github.com/Peter-Grishechkin/Limitwick/wiki/Themes-PiP-and-Widgets)
 - [Settings](https://github.com/Peter-Grishechkin/Limitwick/wiki/Settings)
