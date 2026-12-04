@@ -1,6 +1,6 @@
 **Show Office** in the context menu opens a pixel office seen from above. The sessions of the [Sessions window](Sessions-Window) work there as employees: the same orange Claude figures and `>_` clouds, in the same hats and glasses. Each one walks to the place that fits what its session does, and takes its time on the way.
 
-*Not released yet: the Office window is in development on the `feat/office` branch.*
+*Not released yet: the Office window is in `main` and comes with the next release.*
 
 ## Who is where
 
