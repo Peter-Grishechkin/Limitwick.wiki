@@ -59,7 +59,7 @@ There is no XCTest target. Each test file in `Tests/` is compiled with `swiftc` 
 ./scripts/render-screenshots.sh
 ```
 
-All images in `docs/images` are rendered from the app's own SwiftUI views with fixed demo data by `scripts/ReadmeScreenshots.swift`, not taken as screenshots. The animated `sessions.png` is an APNG assembled with `ffmpeg`; other PNGs are compressed with `oxipng` when it is installed. Without `ffmpeg` the existing `sessions.png` is kept. The wiki links to the same images.
+All images in `docs/images` are rendered from the app's own SwiftUI views with fixed demo data by `scripts/ReadmeScreenshots.swift`, not taken as screenshots. The animated `sessions.png` and `office.png` are APNGs assembled with `ffmpeg`; other PNGs are compressed with `oxipng` when it is installed. Without `ffmpeg` the existing `sessions.png` and `office.png` are kept. The wiki links to the same images.
 
 ## App icon
 

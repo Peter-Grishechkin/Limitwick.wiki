@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/Peter-Grishechkin/Limitwick/main/docs/images/office.png" alt="The Office window animated: employees type at their desks, two wait at the boss's desk with an orange and a red bubble, two meetings with helpers and a +2 badge, two reports in the boss's tray, three sleep in the lounge by the coffee machine" width="532">
+
 **Show Office** in the context menu opens a pixel office seen from above. The sessions of the [Sessions window](Sessions-Window) work there as employees: the same orange Claude figures and `>_` clouds, in the same hats and glasses. Each one walks to the place that fits what its session does, and takes its time on the way.
 
 *Since Limitwick 2.11.*
