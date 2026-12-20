@@ -6,7 +6,7 @@ Limitwick can show an animation to the left of a service's bars while Codex or C
 | Terminal | The service is running a tool, such as a shell command. |
 | Checkmark (briefly) | All detected turns have finished. |
 
-The animation takes space only while it plays. With **Reduce motion** turned on in macOS it is a still image.
+The animation takes space only while it plays. It moves a few times a second, in the steps of the Sessions window, rather than at the display rate: a menu bar icon redrawn 60 times a second kept WindowServer about 10 points busier for as long as a session worked. With **Reduce motion** turned on in macOS it is a still image.
 
 ## How it works
 
