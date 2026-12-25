@@ -51,7 +51,7 @@ There is no XCTest target. Each test file in `Tests/` is compiled with `swiftc` 
 | `ActivityTests.swift` | Hook event handling and the menu bar indicator |
 | `activity-hooks-tests.py` | The Python hook and setup scripts |
 
-GitHub Actions runs the same script on every push to `main` and on pull requests (`.github/workflows/tests.yml`, runner `macos-26`).
+GitHub Actions runs the same script on every push to `main` and on pull requests, then builds the development and the release app (`.github/workflows/tests.yml`, runner `macos-26`).
 
 ## README images
 
