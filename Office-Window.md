@@ -2,7 +2,9 @@
 
 **Show Office** in the context menu opens a pixel office seen from above. The sessions of the [Sessions window](Sessions-Window) work there as employees: the same orange Claude figures and `>_` clouds, in the same hats and glasses. Each one walks to the place that fits what its session does, and takes its time on the way.
 
-*Since Limitwick 2.11.*
+The windows follow the time of day: dawn, day, dusk and night, with the boss's lamp lit after sunset.
+
+*Since Limitwick 2.11, redrawn in 2.13.*
 
 ## Who is where
 

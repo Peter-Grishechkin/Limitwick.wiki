@@ -4,6 +4,7 @@ The main step of each minor version. Full notes for every release, including pat
 
 | Version | Date | Main change |
 | --- | --- | --- |
+| [2.13.0](https://github.com/Peter-Grishechkin/Limitwick/releases/tag/v2.13.0) | 2026-12-25 | The Office redrawn in the 16-bit style of its people, as a warm loft: light and shadow on everything, different things on every desk, plants, a lamp lit after sunset. |
 | [2.12.0](https://github.com/Peter-Grishechkin/Limitwick/releases/tag/v2.12.0) | 2026-12-25 | All animations redrawn: a dotted menu bar icon, a scene for every kind of tool in the Sessions window, new people in the Office; the Sessions window uses about 0.4% CPU instead of 9%. |
 | [2.11.0](https://github.com/Peter-Grishechkin/Limitwick/releases/tag/v2.11.0) | 2026-12-04 | The Office window: sessions as employees of a pixel office, at their desks, at the boss's door, in the meeting room with their subagents and in the lounge. |
 | [2.10.0](https://github.com/Peter-Grishechkin/Limitwick/releases/tag/v2.10.0) | 2026-11-30 | Claude tiles in the Sessions window count the subagents at work; a `claude` started inside a Claude app session no longer gets its own tile. |

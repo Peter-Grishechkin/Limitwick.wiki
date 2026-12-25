@@ -60,7 +60,8 @@ flowchart LR
 | `Sources/SessionGrid.swift` | Sessions window: grid, tiles, a Core Animation layer per mascot |
 | `Sources/Office.swift` | Office window model: floor plan, walkways, places by state, desks, meetings, reports, walks |
 | `Sources/OfficePeople.swift` | The employees, helpers and the boss: drawing and animations |
-| `Sources/OfficeView.swift` | Office drawing: room, furniture, signs; one frame as a list of images |
+| `Sources/OfficeRoom.swift` | Office rooms and furniture in four tones, one palette (`OfficePalette`) for all of them |
+| `Sources/OfficeView.swift` | Office signs, clock and reports; one frame as a list of images |
 | `Sources/OfficeWindowView.swift` | Office window: the frame as Core Animation layers, clicks, hover tag, menu, VoiceOver |
 | `Widget/LimitwickWidget.swift` | Widget bundle: 16 variants (theme × appearance × service) |
 | `Widget/SharedSnapshot.swift` | Snapshot model and file locations, shared by app and widget |
