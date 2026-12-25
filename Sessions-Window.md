@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/Peter-Grishechkin/Limitwick/main/docs/images/sessions.png" alt="The Sessions window animated: mascots step, type, wave, jump with a check, shake on a failed tool call and fall asleep" width="500">
+<img src="https://raw.githubusercontent.com/Peter-Grishechkin/Limitwick/main/docs/images/sessions.png" alt="The Sessions window animated: mascots think, hammer on a laptop, write code, read a book, bang a spoon on an empty bowl, jump with confetti and fall over after a failed turn" width="500">
 
-Choose **Show Sessions** in the menu bar icon's context menu. The window shows your Codex and Claude Code sessions of the last 24 hours, one tile each: a small orange figure for Claude, a cloud with a `>_` face for Codex. It was added in version 2.4.
+Choose **Show Sessions** in the menu bar icon's context menu. The window shows your Codex and Claude Code sessions of the last 24 hours, one tile each: a small orange figure for Claude, a floating cloud with a `>_` screen for a face for Codex. It was added in version 2.4; the animations were redrawn in 2.12.
 
 ## What a tile shows
 
@@ -16,23 +16,23 @@ Choose **Show Sessions** in the menu bar icon's context menu. The window shows y
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Peter-Grishechkin/Limitwick/main/docs/images/session-states-dark.png">
-  <img src="https://raw.githubusercontent.com/Peter-Grishechkin/Limitwick/main/docs/images/session-states-light.png" alt="Tile states: working, running a tool, tool failed, waiting for you, turn finished, new result, idle, failed and lost; tool icons" width="912">
+  <img src="https://raw.githubusercontent.com/Peter-Grishechkin/Limitwick/main/docs/images/session-states-light.png" alt="Tile states: working, running a tool, tool failed, waiting for you, turn finished, new result, idle, failed and lost; the scenes of the tools" width="912">
 </picture>
 
 | State | What the tile does |
 | --- | --- |
-| **Working** | Claude steps in place; the Codex cursor blinks. |
-| **Running a tool** | Claude types; the Codex cursor runs. An icon next to the head shows the kind of tool (see below). |
-| **Tool failed** | The mascot shakes and a red `!` shows for a second. |
-| **Waiting for you** (Claude only) | Crawling orange stripes, a blinking corner light, a waving figure. The caption gets hungrier: `feed me!`, then `hungry · 3m`, then `starving · 12m`. |
-| **Turn finished** | A jump (Codex: three quick blinks) and a check, then the mascot greys out and falls asleep. |
+| **Working** | The mascot thinks: a hand at the chin, wandering eyes, the dots of a thought. |
+| **Running a tool** | A scene for the kind of tool (see below). It stays two seconds after a quick call, so the tile does not flicker. |
+| **Tool failed** | The mascot jumps back from a red `!`, then goes back to work. |
+| **Waiting for you** (Claude only) | A warm light on the tile, an orange corner light and a mascot with an empty bowl. It hops and waves a spoon under `feed me!`, bangs on the bowl after a minute (`hungry · 3m`) and lies flat after five (`starving · 12m`). |
+| **Turn finished** | A jump with confetti and a green check, then a yawn, and the mascot greys out and falls asleep. |
 | **New result** | A green corner light: the turn finished since you last opened the session. |
 | **Idle** | The mascot sleeps and stands still. |
-| **Failed** | The turn ended with an error: a shake, crossed-out eyes (Codex: `>x`), glasses knocked off, a red corner light and the caption `failed 3m ago`. |
-| **Interrupted** (Codex) | The mascot falls asleep without the jump, the check and the green light. |
+| **Failed** | The turn ended with an error: a jolt, dizzy stars, and the mascot lies on the floor beside its hat, with a red corner light and the caption `failed 3m ago`. |
+| **Interrupted** (Codex) | The mascot stops short, looks round, shrugs and falls asleep, without a check or a green light. |
 | **Lost** | No events for 30 minutes, or the agent's process is gone: `?` instead of the sleeping `z`. |
 
-**Tool icons:** a pencil for edits, `>_` for shell commands, an eye for reading files, a magnifier for search, a globe for the web, a small figure for a subagent, a list for a plan, a plug for MCP tools, and a generic icon for anything else. Only the *kind* of tool reaches Limitwick, never the tool's name or input.
+**Tool scenes:** writing code with a big pencil for edits, a laptop for shell commands, a book for reading files, a magnifying glass for search, a globe for the web, a small helper for a subagent, a checklist for a plan, a plug and a socket for MCP tools, and gears for anything else. Only the *kind* of tool reaches Limitwick, never the tool's name or input.
 
 Codex hooks do not report permission prompts, so only Claude tiles can show **Waiting for you**.
 
@@ -44,7 +44,7 @@ Codex hooks do not report permission prompts, so only Claude tiles can show **Wa
 - **Settings → Sessions and Office windows** sets the position and the number of tiles, for the [Office window](Office-Window) too:
   - **Above all windows** (default) or **On the desktop** — one level above desktop icons, under other windows, and it stays in place during Mission Control;
   - **Sessions shown:** 4, 8 or 16 (default 16).
-- **Reduce motion** (System Settings → Accessibility → Display) keeps every tile in one still pose. Tiles also stop animating while other windows cover the whole Sessions window.
+- **Reduce motion** (System Settings → Accessibility → Display) keeps every tile in one still pose. Tiles also stop animating while other windows cover the whole Sessions window. Idle tiles never move.
 
 ## Where the data comes from
 

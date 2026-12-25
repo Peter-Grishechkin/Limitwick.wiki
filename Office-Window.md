@@ -8,8 +8,8 @@
 
 | The session | The employee |
 | --- | --- |
-| Works | Sits at the session's own desk and types, with the tool's icon beside the head. Every session keeps its desk; there are 16. |
-| Waits for your permission | Stands in front of the boss's desk with an orange question bubble, red after five minutes. When three are there, the next ones sit on the bench by the door, then stand in the corridor, and move up as places free. |
+| Works | Sits at the session's own desk, thinks, types or reads, with the tool in a bubble beside the head. Every session keeps its desk; there are 16. |
+| Waits for your permission | Stands in front of the boss's desk with an orange `!` bubble, red after five minutes. When three are there, the next ones sit on the bench by the door, then stand in the corridor, and move up as places free. |
 | Runs subagents | Goes to the meeting room. Up to three small helpers in the session's hat colour sit with it; more show as `+N`. |
 | Finishes a turn while you watch | Jumps with a check at the desk, then takes a report to the tray on the boss's desk: a green sheet, red after a failed turn. Then goes to the lounge. |
 | Is done | Rests in the lounge, asleep. The six most recent rest there; the others doze at their desks. A green or red light over the head means a result you have not seen. |

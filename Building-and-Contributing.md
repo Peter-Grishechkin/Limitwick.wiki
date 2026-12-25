@@ -2,7 +2,7 @@
 
 - A Mac with Apple Silicon and macOS 13 or later (14 or later to run the widget).
 - Xcode Command Line Tools (`xcode-select --install`). Full Xcode is not needed: the build calls `swiftc` directly, there is no Xcode project.
-- Network access on the first build: `build.sh` downloads Sparkle 2.10.1 and Lottie 4.5.2 from their GitHub releases and checks their SHA-256.
+- Network access on the first build: `build.sh` downloads Sparkle 2.10.1 from its GitHub release and checks its SHA-256.
 
 ## Build and run
 
@@ -45,13 +45,13 @@ There is no XCTest target. Each test file in `Tests/` is compiled with `swiftc` 
 | `RefreshCoordinatorTests.swift` | Refresh scheduling and back-off |
 | `NoticeServiceTests.swift` | Low-quota and reset alerts |
 | `SessionTests.swift` | Session store, history parsing, what each tile shows (`SessionLook`) |
-| `SessionMascotTests.swift` | Every outfit in every pose stays inside the frame and keeps the face visible |
+| `SessionMascotTests.swift` | Every drawing of every animation: the face and the hat show, loops keep to their budget of pictures a second |
 | `CardTests.swift` | The shared quota card |
 | `WidgetSnapshotTests.swift` | Widget snapshot files, release and development paths |
 | `ActivityTests.swift` | Hook event handling and the menu bar indicator |
 | `activity-hooks-tests.py` | The Python hook and setup scripts |
 
-`run.sh` runs `build.sh` first if the development app with Lottie is missing. GitHub Actions runs the same script on every push to `main` and on pull requests (`.github/workflows/tests.yml`, runner `macos-26`).
+GitHub Actions runs the same script on every push to `main` and on pull requests (`.github/workflows/tests.yml`, runner `macos-26`).
 
 ## README images
 

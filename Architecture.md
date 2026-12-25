@@ -52,15 +52,19 @@ flowchart LR
 | `Sources/P1Support.swift` | Reset texts, refresh back-off, notice tracking |
 | `Sources/NoticeService.swift` | Low-quota and reset notifications |
 | `Sources/AppSettings.swift` | Preferences and import of legacy settings |
-| `Sources/Activity.swift` | Activity monitors and the Lottie menu bar animation |
+| `Sources/Activity.swift` | Activity monitors and the menu bar animation (`ActivityDots`) |
+| `Sources/MotionClock.swift` | The one clock behind everything that moves; no timer while nothing does |
 | `Sources/Sessions.swift` | Session model, store, history reader, outfits, `SessionLook` |
-| `Sources/SessionGrid.swift` | Sessions window: grid, tiles, pixel mascots, animation clock |
+| `Sources/Mascot.swift` | The mascots: a pose drawn as a small pixel picture, hats, glasses, props |
+| `Sources/MascotMotion.swift` | Their animations: poses with the time each one holds |
+| `Sources/SessionGrid.swift` | Sessions window: grid, tiles, a Core Animation layer per mascot |
 | `Sources/Office.swift` | Office window model: floor plan, walkways, places by state, desks, meetings, reports, walks |
-| `Sources/OfficeView.swift` | Office drawing: room, furniture, employees, helpers, signs; one frame as a list of images |
+| `Sources/OfficePeople.swift` | The employees, helpers and the boss: drawing and animations |
+| `Sources/OfficeView.swift` | Office drawing: room, furniture, signs; one frame as a list of images |
 | `Sources/OfficeWindowView.swift` | Office window: the frame as Core Animation layers, clicks, hover tag, menu, VoiceOver |
 | `Widget/LimitwickWidget.swift` | Widget bundle: 16 variants (theme × appearance × service) |
 | `Widget/SharedSnapshot.swift` | Snapshot model and file locations, shared by app and widget |
-| `Resources/useAnimations/` | Hook and setup scripts, Lottie animations |
+| `Resources/useAnimations/` | Hook and setup scripts; installed hooks are found by this folder name |
 | `scripts/` | Icon rendering, README images, appcast and release notes helpers |
 
 ## Design rules
@@ -76,11 +80,9 @@ flowchart LR
 | Dependency | Version | Use | License |
 | --- | --- | --- | --- |
 | [Sparkle](https://sparkle-project.org) | 2.10.1 | App updates | MIT |
-| [Lottie](https://github.com/airbnb/lottie-ios) | 4.5.2 | Menu bar activity animations | Apache 2.0 |
-| [useAnimations](https://github.com/useAnimations/react-useanimations) | — | Lottie JSON icons (stroke widened for the menu bar) | MIT |
 | [VT323](https://fonts.google.com/specimen/VT323) | — | Terminal theme font | SIL OFL 1.1 |
 
-Sparkle and Lottie are downloaded by `build.sh` and checked against fixed SHA-256 hashes; they are not stored in the repository.
+Sparkle is downloaded by `build.sh` and checked against a fixed SHA-256 hash; it is not stored in the repository.
 
 ## Identifiers
 
